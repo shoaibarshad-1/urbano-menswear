@@ -1,0 +1,224 @@
+/* Shop page content only. Shared theme, typography, navbar and footer live in style.css. */
+.collection-intro {
+    padding: 36px 0 30px;
+    border-bottom: 1px solid var(--border-light)
+}
+
+.collection-intro .eyebrow {
+    font-size: .68rem;
+    letter-spacing: .14em;
+    color: var(--text-muted);
+    font-weight: 600
+}
+
+.collection-intro h1 {
+    font-family: var(--font-serif);
+    font-size: clamp(2.3rem, 4vw, 3.5rem);
+    font-weight: 500;
+    line-height: 1.12;
+    letter-spacing: -.035em;
+    margin: 8px 0 8px
+}
+
+.intro-copy {
+    font-size: .95rem;
+    color: var(--text-secondary)
+}
+
+.text-link {
+    display: inline-flex;
+    gap: 8px;
+    align-items: center;
+    margin-top: 15px;
+    padding-bottom: 4px;
+    border-bottom: 1px solid var(--border-dark);
+    font-size: .82rem
+}
+
+.collection-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    padding: 25px 0 14px
+}
+
+.collection-heading .eyebrow {
+    font-size: .66rem;
+    letter-spacing: .14em;
+    color: var(--text-muted);
+    font-weight: 600
+}
+
+.collection-heading h2 {
+    font: 500 1.65rem/1.2 var(--font-serif);
+    margin-top: 4px
+}
+
+.product-count {
+    font-size: .82rem;
+    color: var(--text-secondary)
+}
+
+.collection-tools {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--border-light);
+    font-size: .78rem;
+    color: var(--text-secondary)
+}
+
+.product-section {
+    scroll-margin-top: 100px;
+    padding-top: 12px
+}
+
+.section-title {
+    font: 500 1.4rem/1.25 var(--font-serif);
+    padding: 12px 0
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px 14px;
+    padding-bottom: 28px
+}
+
+.product-grid .product-card {
+    display: block;
+    min-width: 0;
+    position: relative
+}
+
+.pro-image {
+    width: 100%;
+    aspect-ratio: 3/4;
+    object-fit: cover;
+    object-position: center 30%;
+    background: var(--bg-card);
+    transition: filter .25s ease
+}
+
+.product-card:hover .pro-image {
+    filter: brightness(.96)
+}
+
+.pro-name {
+    font-size: .9rem;
+    font-weight: 600;
+    line-height: 1.4;
+    margin: 9px 0 3px;
+    padding-right: 58px
+}
+
+.pro-des {
+    font-size: .76rem;
+    line-height: 1.5;
+    color: var(--text-secondary);
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    padding-right: 54px
+}
+
+.pro-price {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    font-size: .82rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    background: var(--bg-primary);
+    padding-left: 7px
+}
+
+.closing-note {
+    border-top: 1px solid var(--border-light);
+    border-bottom: 1px solid var(--border-light);
+    padding: 28px 0;
+    margin: 10px 0 42px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px
+}
+
+.closing-note .eyebrow {
+    font-size: .66rem;
+    letter-spacing: .14em;
+    color: var(--text-muted);
+    font-weight: 600
+}
+
+.closing-note h2 {
+    font: 500 1.6rem/1.25 var(--font-serif);
+    margin: 4px 0
+}
+
+.closing-note p:not(.eyebrow) {
+    font-size: .85rem;
+    color: var(--text-secondary)
+}
+
+.outline-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 18px;
+    border: 1px solid var(--border-mid);
+    padding: 10px 15px;
+    font-size: .78rem;
+    white-space: nowrap;
+    transition: background-color .2s, color .2s
+}
+
+.outline-link:hover {
+    background: var(--bg-dark);
+    color: var(--text-light)
+}
+
+@media(max-width:880px) {
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px 12px
+    }
+}
+
+@media(max-width:600px) {
+    .collection-intro {
+        padding: 28px 0 24px
+    }
+
+    .collection-heading {
+        align-items: start;
+        gap: 10px;
+        flex-direction: column
+    }
+
+    .collection-heading h2 {
+        font-size: 1.45rem
+    }
+
+    .product-grid {
+        gap: 18px 10px
+    }
+
+    .pro-name {
+        font-size: .82rem
+    }
+
+    .pro-des {
+        font-size: .72rem
+    }
+
+    .closing-note {
+        align-items: flex-start;
+        flex-direction: column
+    }
+
+    .outline-link {
+        margin-top: 4px
+    }
+}

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>URBANO | Your Details</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="order.css">
+</head>
+<body>
+  <div class="announcement-bar">Elevate Your Everyday | Discover the New Collection</div>
+  <header class="site-header">
+    <div class="container nav-container">
+      
+      <!-- Brand Logo -->
+      <a href="index.html" class="brand-logo" aria-label="Urbano Home">
+        URBANO
+      </a>
+
+      <!-- Center Desktop Navigation -->
+      <nav class="main-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html"  aria-current="page">Home</a></li>
+          <li class="nav-item has-dropdown">
+            <a href="shop.html" class="nav-link shop-link">Shop</a>
+            <ul class="shop-dropdown" aria-label="Shop categories">
+              <li><a href="shop.html#shirts">Shirts</a></li>
+              <li><a href="shop.html#pants">Pants</a></li>
+              <li><a href="shop.html#tshirts">T-shirts</a></li>
+              <li><a href="shop.html#trousers">Trousers</a></li>
+              <li><a href="shop.html#jackets">Jackets</a></li>
+            </ul>
+          </li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Right Action Icons (Image 1) -->
+      <div class="nav-actions">
+        <a href="#search" class="action-btn" aria-label="Search Collection">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/>
+            <line x1="16.5" y1="16.5" x2="21" y2="21"/>
+          </svg>
+        </a>
+
+        <a href="#account" class="action-btn" aria-label="User Account">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="8" r="4"/>
+            <path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/>
+          </svg>
+        </a>
+
+        <a href="#wishlist" class="action-btn" aria-label="Saved Wishlist">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 20.5s-8-5-8-11a4.6 4.6 0 0 1 8-3 4.6 4.6 0 0 1 8 3c0 6-8 11-8 11z"/>
+          </svg>
+        </a>
+
+        <a href="cart.html" class="action-btn" aria-label="Shopping Bag">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="4" y="4" width="16" height="17" rx="3"/>
+            <path d="M9 8a3 3 0 0 0 6 0"/>
+          </svg>
+        </a>
+      </div>
+
+    </div>
+  </header>
+
+  <main class="order-page">
+    <div class="order-breadcrumb"><a href="home.html">Home</a><span>/</span><a href="cart.html">Shopping bag</a><span>/</span><span>Your details</span></div>
+    <h1>A few details. Then it’s yours.</h1>
+    <p class="order-intro">Add your contact and delivery information to complete your order.</p>
+    <div class="order-layout">
+      <form id="order-form" class="order-form" action="orderconfirm.html" method="get">
+        <h2>Contact details</h2>
+        <div class="form-grid">
+          <label>First name<input type="text" autocomplete="given-name" required></label>
+          <label>Last name<input type="text" autocomplete="family-name" required></label>
+          <label class="full-field">Email address<input type="email" autocomplete="email" required></label>
+          <label class="full-field">Phone number<input type="tel" autocomplete="tel" placeholder="03XX XXXXXXX" required></label>
+        </div>
+        <h2 class="section-heading">Delivery address</h2>
+        <div class="form-grid">
+          <label class="full-field">Street address<input type="text" autocomplete="street-address" required></label>
+          <label>City<input type="text" autocomplete="address-level2" required></label>
+          <label>Postal code<input type="text" autocomplete="postal-code" required></label>
+        </div>
+        <h2 class="section-heading">Payment method</h2>
+        <div class="payment-options">
+          <label class="payment-option"><input type="radio" name="payment" value="Cash on Delivery (COD)" checked><span><strong>Cash on Delivery (COD)</strong><small>Pay when your order arrives.</small></span></label>
+          <label class="payment-option"><input type="radio" name="payment" value="Online payment"><span><strong>Online payment</strong><small>Online payment option selected.</small></span></label>
+        </div>
+        <p id="order-error" class="order-error" role="alert"></p>
+        <button class="order-button" type="submit">ORDER NOW&nbsp; →</button>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container"><div class="footer-top">
+      <div class="footer-brand-col"><span class="footer-logo">URBANO</span><p class="footer-tagline">Refined essentials. Modern silhouettes. Everyday confidence.</p><a href="mailto:hello@urbano.pk" class="footer-email">hello@urbano.pk</a></div>
+      <div><h4 class="footer-col-title">EXPLORE</h4><ul class="footer-links-list"><li><a href="shop.html#shirts" class="footer-link">Shirts</a></li><li><a href="shop.html#trousers" class="footer-link">Trousers</a></li><li><a href="shop.html#tshirts" class="footer-link">T-Shirts</a></li><li><a href="shop.html#jackets" class="footer-link">Jackets</a></li></ul></div>
+      <div><h4 class="footer-col-title">INFORMATION</h4><ul class="footer-links-list"><li><a href="about.html" class="footer-link">About Us</a></li><li><a href="contact.html" class="footer-link">Contact</a></li><li><a href="#shipping" class="footer-link">Shipping &amp; returns</a></li><li><a href="#size-guide" class="footer-link">Size guide</a></li></ul></div>
+      <div><h4 class="footer-col-title">FOLLOW ALONG</h4><ul class="footer-links-list"><li><a href="https://instagram.com" class="footer-link">Instagram</a></li><li><a href="https://facebook.com" class="footer-link">Facebook</a></li><li><a href="https://pinterest.com" class="footer-link">Pinterest</a></li></ul></div>
+    </div><div class="footer-bottom"><p>&copy; 2026 URBANO. All rights reserved.</p><div class="footer-bottom-links"><a href="#privacy">Privacy policy</a><span>/</span><a href="#terms">Terms &amp; conditions</a><span>/</span><span>Pakistan &middot; PKR</span></div></div></div>
+  </footer>
+</body>
+</html>
