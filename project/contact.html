@@ -79,6 +79,8 @@
   </header>
 
   <main id="main-content">
+
+
     <!-- CONTACT HERO & FORM SECTION -->
     <section class="contact-hero-section" aria-label="Contact Information and Inquiry Form">
       <div class="container">
@@ -157,9 +159,9 @@
                 </div>
                 <div class="form-field">
                   <label for="phone-number">Phone / WhatsApp</label>
-                  <input type="tel" id="phone-number" name="phone" autocomplete="tel">
+                  <input type="tel" id="phone-number" name="phone" autocomplete="tel" inputmode="numeric" maxlength="11" placeholder="03XXXXXXXXX" pattern="03[0-9]{9}" 
+                  title="Please enter an 11-digit number starting with 03, like 03XXXXXXXXX">              
                 </div>
-              </div>
 
               <div class="form-field">
                 <label for="inquiry-type">Topic of Inquiry *</label>
@@ -238,11 +240,13 @@
 
   </main>
 
+  <!-- FOOTER -->
   <footer class="site-footer">
     <div class="container">
       
       <div class="footer-top">
         
+        <!-- Brand Column -->
         <div class="footer-brand-col">
           <span class="footer-logo">URBANO</span>
           <p class="footer-tagline">
@@ -251,6 +255,7 @@
           <a href="mailto:hello@urbano.pk" class="footer-email">hello@urbano.pk</a>
         </div>
 
+        <!-- Explore Links -->
         <div>
           <h4 class="footer-col-title">EXPLORE</h4>
           <ul class="footer-links-list">
@@ -261,6 +266,7 @@
           </ul>
         </div>
 
+        <!-- Information Links -->
         <div>
           <h4 class="footer-col-title">INFORMATION</h4>
           <ul class="footer-links-list">
@@ -270,7 +276,8 @@
             <li><a href="#size-guide" class="footer-link">Size guide</a></li>
           </ul>
         </div>
-        
+
+        <!-- Follow Along -->
         <div>
           <h4 class="footer-col-title">FOLLOW ALONG</h4>
           <ul class="footer-links-list">
