@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact Us — URBANO | Client Care &amp; Studio</title>
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -29,7 +31,7 @@
       <!-- Center Desktop Navigation -->
       <nav class="main-nav" aria-label="Main Navigation">
         <ul class="nav-list">
-          <li><a href="index.html"  aria-current="page">Home</a></li>
+          <li><a href="index.html" class="nav-link">Home</a></li>
           <li class="nav-item has-dropdown">
             <a href="shop.html" class="nav-link shop-link">Shop</a>
             <ul class="shop-dropdown" aria-label="Shop categories">
@@ -41,7 +43,7 @@
             </ul>
           </li>
           <li><a href="about.html" class="nav-link">About Us</a></li>
-          <li><a href="contact.html" class="nav-link active class="nav-link">Contact</a></li>
+          <li><a href="contact.html" class="nav-link active" aria-current="page">Contact</a></li>
         </ul>
       </nav>
 
@@ -162,6 +164,7 @@
                   <input type="tel" id="phone-number" name="phone" autocomplete="tel" inputmode="numeric" maxlength="11" placeholder="03XXXXXXXXX" pattern="03[0-9]{9}" 
                   title="Please enter an 11-digit number starting with 03, like 03XXXXXXXXX">              
                 </div>
+              </div>
 
               <div class="form-field">
                 <label for="inquiry-type">Topic of Inquiry *</label>

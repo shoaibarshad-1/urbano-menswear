@@ -256,7 +256,11 @@
     }
 
     .cart-columns {
-        grid-template-columns: 1fr 86px 75px;
+        display: none;
+    }
+
+    .cart-care {
+        align-items: flex-start;
     }
 
     .cart-item {
