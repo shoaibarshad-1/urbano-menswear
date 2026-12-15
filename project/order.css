@@ -1,4 +1,4 @@
-/* Styles for order details and confirmation pages */
+
 .order-page,
 .confirmation-page {
   max-width: 1240px;
@@ -18,7 +18,7 @@
   color: #5c5852;
 }
 
-.order-page>h1 {
+.order-page > h1 {
   font-family: var(--font-serif);
   font-size: 31px;
   line-height: 1.25;
@@ -42,14 +42,14 @@
   font-weight: 500;
 }
 
-.order-form>h2:first-child {
+.order-form > h2:first-child {
   padding-bottom: 13px;
   border-bottom: 1px solid #d8d1c7;
 }
 
 .form-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-columns: 1fr 1fr;
   gap: 14px 16px;
   padding: 16px 0 23px;
 }
@@ -258,13 +258,12 @@
 }
 
 @media (max-width: 560px) {
-
   .order-page,
   .confirmation-page {
     padding: 22px 20px 38px;
   }
 
-  .order-page>h1,
+  .order-page > h1,
   .confirmation-card h1 {
     font-size: 25px;
   }
@@ -284,7 +283,6 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-
   .check-circle,
   .check-path {
     animation-duration: .01ms;
