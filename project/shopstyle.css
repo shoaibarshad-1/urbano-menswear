@@ -1,239 +1,242 @@
-/* Shop page content only. Shared theme, typography, navbar and footer live in style.css. */
+
 .collection-intro {
     padding: 36px 0 30px;
-    border-bottom: 1px solid var(--border-light)
+    border-bottom: 1px solid #E4DED5;
 }
 
 .collection-intro .eyebrow {
-    font-size: .68rem;
-    letter-spacing: .14em;
-    color: var(--text-muted);
-    font-weight: 600
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #88837C;
+    font-weight: 600;
 }
 
 .collection-intro h1 {
-    font-family: var(--font-serif);
-    font-size: clamp(2.3rem, 4vw, 3.5rem);
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 40px;
     font-weight: 500;
     line-height: 1.12;
-    letter-spacing: -.035em;
-    margin: 8px 0 8px
+    letter-spacing: -1.4px;
+    margin: 8px 0 8px;
 }
 
 .intro-copy {
-    font-size: .95rem;
-    color: var(--text-secondary)
+    font-size: 15px;
+    color: #5C5852;
 }
 
 .text-link {
     display: inline-flex;
-    gap: 8px;
     align-items: center;
+    gap: 8px;
     margin-top: 15px;
     padding-bottom: 4px;
-    border-bottom: 1px solid var(--border-dark);
-    font-size: .82rem
+    border-bottom: 1px solid #141414;
+    font-size: 13px;
 }
 
 .collection-heading {
     display: flex;
     align-items: end;
     justify-content: space-between;
-    padding: 25px 0 14px
+    padding: 25px 0 14px;
 }
 
 .collection-heading .eyebrow {
-    font-size: .66rem;
-    letter-spacing: .14em;
-    color: var(--text-muted);
-    font-weight: 600
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #88837C;
+    font-weight: 600;
 }
 
 .collection-heading h2 {
-    font: 500 1.65rem/1.2 var(--font-serif);
-    margin-top: 4px
+    font: 500 26px/1.2 'Playfair Display', Georgia, serif;
+    margin-top: 4px;
 }
 
 .product-count {
-    font-size: .82rem;
-    color: var(--text-secondary)
+    font-size: 13px;
+    color: #5C5852;
 }
 
 .collection-tools {
-    min-height: 44px;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    border-bottom: 1px solid var(--border-light);
-    font-size: .78rem;
-    color: var(--text-secondary)
+    min-height: 44px;
+    border-bottom: 1px solid #E4DED5;
+    font-size: 12px;
+    color: #5C5852;
 }
 
 .product-section {
+    padding-top: 12px;
     scroll-margin-top: 100px;
-    padding-top: 12px
 }
 
 .section-title {
-    font: 500 1.4rem/1.25 var(--font-serif);
-    padding: 12px 0
+    font: 500 22px/1.25 'Playfair Display', Georgia, serif;
+    padding: 12px 0;
 }
 
 .product-grid {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(4, 1fr);
     gap: 24px 14px;
-    padding-bottom: 28px
+    padding-bottom: 28px;
 }
 
 .product-grid .product-card {
     display: block;
+    position: relative;
     min-width: 0;
-    position: relative
 }
 
 .pro-image {
     width: 100%;
-    aspect-ratio: 3/4;
+    aspect-ratio: 3 / 4;
     object-fit: cover;
     object-position: center 30%;
-    background: var(--bg-card);
-    transition: filter .25s ease
+    background: #F1ECE4;
+    transition: filter 0.25s ease;
 }
 
 .product-card:hover .pro-image {
-    filter: brightness(.96)
+    filter: brightness(0.96);
 }
 
 .pro-name {
-    font-size: .9rem;
+    font-size: 14px;
     font-weight: 600;
     line-height: 1.4;
     margin: 9px 0 3px;
-    padding-right: 72px
+    padding-right: 72px;
 }
 
 .pro-des {
-    font-size: .76rem;
+    font-size: 12px;
     line-height: 1.5;
-    color: var(--text-secondary);
+    color: #5C5852;
     display: -webkit-box;
     -webkit-line-clamp: 2;
     -webkit-box-orient: vertical;
     overflow: hidden;
-    padding-right: 72px
+    padding-right: 72px;
 }
 
 .pro-price {
     position: absolute;
     right: 0;
     bottom: 0;
-    font-size: .82rem;
+    font-size: 13px;
     font-weight: 600;
-    color: var(--text-primary);
-    background: var(--bg-primary);
-    padding-left: 7px
+    color: #121212;
+    background: #F8F5F0;
+    padding-left: 7px;
 }
 
 .closing-note {
-    border-top: 1px solid var(--border-light);
-    border-bottom: 1px solid var(--border-light);
-    padding: 28px 0;
-    margin: 10px 0 42px;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 20px
+    gap: 20px;
+    border-top: 1px solid #E4DED5;
+    border-bottom: 1px solid #E4DED5;
+    padding: 28px 0;
+    margin: 10px 0 42px;
 }
 
 .closing-note .eyebrow {
-    font-size: .66rem;
-    letter-spacing: .14em;
-    color: var(--text-muted);
-    font-weight: 600
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #88837C;
+    font-weight: 600;
 }
 
 .closing-note h2 {
-    font: 500 1.6rem/1.25 var(--font-serif);
-    margin: 4px 0
+    font: 500 26px/1.25 'Playfair Display', Georgia, serif;
+    margin: 4px 0;
 }
 
 .closing-note p:not(.eyebrow) {
-    font-size: .85rem;
-    color: var(--text-secondary)
+    font-size: 14px;
+    color: #5C5852;
 }
 
 .outline-link {
     display: inline-flex;
     align-items: center;
     gap: 18px;
-    border: 1px solid var(--border-mid);
+    border: 1px solid #CEC6BA;
     padding: 10px 15px;
-    font-size: .78rem;
+    font-size: 12px;
     white-space: nowrap;
-    transition: background-color .2s, color .2s
+    transition: background-color 0.2s, color 0.2s;
 }
 
 .outline-link:hover {
-    background: var(--bg-dark);
-    color: var(--text-light)
+    background: #141414;
+    color: #F8F5F0;
 }
 
-@media(max-width:1100px) {
+@media (max-width: 1100px) {
     .product-grid {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-columns: repeat(3, 1fr);
     }
 }
 
-@media(max-width:880px) {
+@media (max-width: 880px) {
     .product-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 20px 12px
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px 12px;
     }
 }
 
-@media(max-width:600px) {
+@media (max-width: 600px) {
     .collection-intro {
-        padding: 28px 0 24px
+        padding: 28px 0 24px;
+    }
+
+    .collection-intro h1 {
+        font-size: 37px;
     }
 
     .collection-heading {
         align-items: start;
         gap: 10px;
-        flex-direction: column
+        flex-direction: column;
     }
 
     .collection-heading h2 {
-        font-size: 1.45rem
+        font-size: 23px;
     }
 
     .product-grid {
-        gap: 18px 10px
+        gap: 18px 10px;
     }
 
     .pro-name {
-        font-size: .82rem;
-        padding-right: 0
+        font-size: 13px;
+        padding-right: 0;
     }
 
     .pro-des {
-        font-size: .72rem;
-        padding-right: 0
+        font-size: 12px;
+        padding-right: 0;
     }
 
     .pro-price {
         position: static;
         display: block;
         padding-left: 0;
-        margin-top: 6px
+        margin-top: 6px;
     }
-
+    
     .closing-note {
         align-items: flex-start;
-        flex-direction: column
+        flex-direction: column;
     }
-
     .outline-link {
-        margin-top: 4px
+        margin-top: 4px;
     }
 }
