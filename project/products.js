@@ -1,5 +1,5 @@
+// Shirts
 const shirts = [
-  // ==================== FORMAL SHIRTS ====================
   {
     id: "SHI-FOR-01",
     name: "Classic White Formal Shirt",
@@ -7,7 +7,6 @@ const shirts = [
     subcategory: "Formal",
     price: 2490,
     description: "A crisp white shirt with a clean collar and tailored fit, ideal for office and formal occasions.",
-    // image: "./images/Classic White Formal Shirt.jpg"
     image:"./images/Classic White Formal Shirt.jpg"
   },
   {
@@ -46,8 +45,6 @@ const shirts = [
     description: "A timeless navy shirt made for smart styling with dress pants or chinos.",
     image: "./images/Navy Blue Formal Shirt.jpg"
   },
-
-  // ==================== CASUAL SHIRTS ====================
   {
     id: "SHI-CAS-01",
     name: "Olive Casual Button-Down",
@@ -94,8 +91,7 @@ const shirts = [
     image: "./images/Black Casual Overshirt.png"
   }
 ]
-
-  // ==================== FORMAL PANTS ====================
+ // Pants
  const pants = [ {
     id: "PAN-FOR-01",
     name: "Black Slim Fit Dress Pants",
@@ -141,8 +137,6 @@ const shirts = [
     description: "Classic grey trousers with a structured look for formal styling.",
     image: "./images/Classic Grey Suit Trousers.jpg"
   },
-
-  // ==================== JEANS ====================
   {
     id: "PAN-JEA-01",
     name: "Dark Blue Straight Jeans",
@@ -190,7 +184,7 @@ const shirts = [
   }
 ]
 
-  // ==================== COLLARED T-SHIRTS ====================
+// Tshirts
  const tshirt = [ {
     id: "TSS-COL-01",
     name: "White Polycotton Textured Polo T-Shirt",
@@ -255,8 +249,7 @@ const shirts = [
     image: "./images/Charcoal Minimal Polo.jpg"
   }
 ]
-
-  // ==================== CASUAL TROUSERS ====================
+// Trousers
 const trouser = [  {
     id: "TRO-CAS-01",
     name: "Beige Casual Trouser",
@@ -293,8 +286,6 @@ const trouser = [  {
     description: "Stone grey trousers designed for comfortable smart-casual outfits.",
     image: "./images/Stone Grey Casual Trousers.jpg"
   },
-
-  // ==================== CARGO PANTS ====================
   {
     id: "TRO-CAR-01",
     name: "Black Utility Cargo Pants",
@@ -322,8 +313,7 @@ const trouser = [  {
     description: "Khaki cargo trousers with a relaxed shape and functional detailing.",
     image: "./images/Khaki Relaxed Cargo Pants.png"
   }]
-
-  // ==================== JACKETS ====================
+// Jackets
 const jackets = [  {
     id: "JAC-OUT-01",
     name: "Black Lightweight Bomber Jacket",
